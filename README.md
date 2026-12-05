@@ -27,7 +27,7 @@ A project aimed at reverse engineering the online services of Everybody's Golf 6
 
 ### PlayStation 3
 
-Download the latest **PS3_Plugin/Artemis** file from the [Releases](https://github.com/HbSpartanIV/Everybody-s-Golf-6-Custom-Online-Service/releases) section.
+Download the latest **PS3_Plugin-Artemis** file from the [Releases](https://github.com/HbSpartanIV/Everybody-s-Golf-6-Custom-Online-Service/releases) section.
 
 Option A (recommended): the plugin - patches the game by itself every time you start it.
 
