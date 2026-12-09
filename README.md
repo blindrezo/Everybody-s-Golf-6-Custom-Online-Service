@@ -6,7 +6,7 @@ A project aimed at reverse engineering the online services of Everybody's Golf 6
 | Platform      | Hardware           | Region | Title ID  | Version     | Status     |
 |---------------|--------------------|--------|-----------|-------------|------------|
 | PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80864 | 1.03 (PSN)  | ✅ Working |
-| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00424 | 1.03 (PSN)  | Untested   |
+| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00424 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30089 | 1.27 (disc) | Untested   |
 | PlayStation 3 | Physical (CFW/HEN) | JP     | NPJA00086 | 1.27 (PSN)  | ✅ Working |
 |---------------|--------------------|--------|-----------|-------------|------------|
