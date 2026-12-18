@@ -1,7 +1,11 @@
-# Everybody's Golf 6 Custom Online Service
-A project aimed at reverse engineering the online services of Everybody's Golf 6 to make it playable online once again on emulators and real hardware
+# みんなのGOLF 5 & 6 Custom Online Service
+**Everybody's Golf / Hot Shots Golf 5 & 6**: a project aimed at reverse engineering the online services of
+みんなのGOLF 6 (Hot Shots Golf: World Invitational, Everybody's Golf) and みんなのGOLF 5
+(Hot Shots Golf: Out of Bounds, Everybody's Golf: World Tour) to make them playable online once again on emulators and real hardware.
 
 ## Supported versions
+
+### みんなのGOLF 6 / Everybody's Golf / Hot Shots Golf: World Invitational
 
 | Platform      | Hardware           | Region | Title ID  | Version     | Status     |
 |---------------|--------------------|--------|-----------|-------------|------------|
@@ -9,19 +13,35 @@ A project aimed at reverse engineering the online services of Everybody's Golf 6
 | PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00424 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30089 | 1.27 (disc) | Untested   |
 | PlayStation 3 | Physical (CFW/HEN) | JP     | NPJA00086 | 1.27 (PSN)  | ✅ Working |
-|---------------|--------------------|--------|-----------|-------------|------------|
 | PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80864 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00424 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30089 | 1.27 (disc) | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | JP     | NPJA00086 | 1.27 (PSN)  | Untested   |
-|---------------|--------------------|--------|-----------|-------------|------------|
 | PS Vita       | Physical (HENkaku) | US     | PCSA00009 | 1.09        | ✅ Working |
 | PS Vita       | Physical (HENkaku) | EU     | PCSF00006 | 1.09        | ✅ Working |
 | PS Vita       | Physical (HENkaku) | JP     | PCSC00001 | 1.36        | ✅ Working |
-|---------------|--------------------|--------|-----------|-------------|------------|
 | PS Vita       | Emulator (Vita3K)  | US     | PCSA00009 | 1.09        | Untested   |
 | PS Vita       | Emulator (Vita3K)  | EU     | PCSF00006 | 1.09        | Untested   |
 | PS Vita       | Emulator (Vita3K)  | JP     | PCSC00001 | 1.36        | Untested   |
+
+### みんなのGOLF 5 / Everybody's Golf: World Tour / Hot Shots Golf: Out of Bounds
+
+| Platform      | Hardware           | Region | Title ID  | Version                          | Status        |
+|---------------|--------------------|--------|-----------|----------------------------------|---------------|
+| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | PlayStation Move Taiou (pad)     | ✅ Working    |
+| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | 1.01 (2007 disc)                 | Untested      |
+| PlayStation 3 | Physical (CFW/HEN) | EU     | BCES00068 | 1.00 (disc)                      | Not yet       |
+| PlayStation 3 | Physical (CFW/HEN) | US     | BCUS98115 | 1.00 (disc)                      | Not yet       |
+| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00335 | 1.00 (PSN)                       | Not yet       |
+| PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80765 | 1.00 (PSN)                       | Not yet       |
+| PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | PlayStation Move Taiou (pad)     | ✅ Working    |
+| PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | 1.01 (2007 disc)                 | ⚠️ Partial (no tournaments) |
+| PlayStation 3 | Emulator (RPCS3)   | EU     | BCES00068 | 1.00 (disc)                      | ✅ Working    |
+| PlayStation 3 | Emulator (RPCS3)   | US     | BCUS98115 | 1.00 (disc)                      | ✅ Working    |
+| PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00335 | 1.00 (PSN)                       | ✅ Working    |
+| PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80765 | 1.00 (PSN)                       | ✅ Working    |
+
+PlayStation Move versions (`Move.self`, `*_Move.self`) are not supported yet: choose the normal version when the game asks.
 
 ## Installation
 
@@ -48,14 +68,14 @@ Needs [Python 3](https://www.python.org/downloads/) (on **Windows** tick "Add py
 
 1. Close RPCS3 if you have it open.
 2. - If on **Windows** Double-click "PC\MG6_RPCS3_setup.bat".
-   - If on **Linux** open the **Terminal** and **CD** to the folder you have the script under and type ```Bash MG6_RPCS3_setup_Linux.sh```.
-   - If on **macOS** open the **Terminal** and **CD** to the folder you have the script under and type ```Bash MG6_RPCS3_setup_Mac.sh```.
+   - If on **Linux** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MG6_RPCS3_setup.sh``` (or double-click it and choose Run).
+   - If on **macOS** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MG6_RPCS3_setup.command``` (or right-click it > Open).
 3. If you are using **RPCN** just press enter when prompted to type a username, if not type in your preferred username.
 4. Start RPCS3 and the game, then choose Online.
 5. 
 With an RPCN account (Configuration > RPCN) your RPCN name is used; without one, the name you typed.
 
-The tool changes only the MG6 patches and the network settings of these games and keeps backups (*.bak-mg6).
+The tool changes only the MG5/MG6 patches and the network settings of these games and keeps backups (*.bak-mg6).
 
 ### PS Vita
 
