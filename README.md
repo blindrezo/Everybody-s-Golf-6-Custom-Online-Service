@@ -10,8 +10,8 @@
 | Platform      | Hardware           | Region | Title ID  | Version                      | Status     |
 |---------------|--------------------|--------|-----------|------------------------------|------------|
 | PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | PlayStation Move Taiou (DS3) | ✅ Working |
-| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00335 | 1.00 (PSN)                   | Testing    |
-| PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80765 | 1.00 (PSN)                   | Testing    |
+| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00335 | 1.00 (PSN)                   | ✅ Working |
+| PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80765 | 1.00 (PSN)                   | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | PlayStation Move Taiou (DS3) | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00335 | 1.00 (PSN)                   | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80765 | 1.00 (PSN)                   | ✅ Working |
