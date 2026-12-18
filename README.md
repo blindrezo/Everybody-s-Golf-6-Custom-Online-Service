@@ -44,11 +44,11 @@ supported yet). The original discs (JP 2007, EU BCES00068, US BCUS98115) are not
 
 Download the latest **PS3_Plugin** file from the [Releases](https://github.com/HbSpartanIV/Everybody-s-Golf-6-Custom-Online-Service/releases) section.
 
-1. Copy "PS3\plugin\mg6patch.sprx" and "PS3\plugin\mg6patch.txt" to "/dev_hdd0/plugins/"
+1. Copy "PS3\plugin\mngpatch.sprx" and "PS3\plugin\mngpatch.txt" to "/dev_hdd0/plugins/"
    using webMAN file manager, FTP or USB stick.
 2. Add this line to the boot plugin list (Cobra: "/dev_hdd0/boot_plugins.txt", HEN: "/dev_hdd0/boot_plugins_hen.txt")
    ```
-   /dev_hdd0/plugins/mg6patch.sprx
+   /dev_hdd0/plugins/mngpatch.sprx
    ```
    then reboot the Console.
 4. Start the game and you should be able to go online.
@@ -62,15 +62,15 @@ Download the latest **PC_RPCS3** file from the [Releases](https://github.com/HbS
 Needs [Python 3](https://www.python.org/downloads/) (on **Windows** tick "Add python.exe to PATH" when installing) and the game installed in RPCS3.
 
 1. Close RPCS3 if you have it open.
-2. - If on **Windows** Double-click "PC\MG6_RPCS3_setup.bat".
-   - If on **Linux** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MG6_RPCS3_setup.sh``` (or double-click it and choose Run).
-   - If on **macOS** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MG6_RPCS3_setup.command``` (or right-click it > Open).
+2. - If on **Windows** Double-click "PC\MNG_RPCS3_setup.bat".
+   - If on **Linux** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MNG_RPCS3_setup.sh``` (or double-click it and choose Run).
+   - If on **macOS** open the **Terminal** and **CD** to the folder you have the script under and type ```bash MNG_RPCS3_setup.command``` (or right-click it > Open).
 3. If you are using **RPCN** just press enter when prompted to type a username, if not type in your preferred username.
 4. Start RPCS3 and the game, then choose Online.
 5. 
 With an RPCN account (Configuration > RPCN) your RPCN name is used; without one, the name you typed.
 
-The tool changes only the MG5/MG6 patches and the network settings of these games and keeps backups (*.bak-mg6).
+The tool changes only the MG5/MG6 patches and the network settings of these games and keeps backups (*.bak-mng).
 
 ### PS Vita
 
