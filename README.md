@@ -1,9 +1,20 @@
 # みんなのGOLF 5 & 6 Custom Online Service
 **Everybody's Golf / Hot Shots Golf 5 & 6**: a project aimed at reverse engineering the online services of
-みんなのGOLF 6 (Hot Shots Golf: World Invitational, Everybody's Golf) and みんなのGOLF 5
-(Hot Shots Golf: Out of Bounds, Everybody's Golf: World Tour) to make them playable online once again on emulators and real hardware.
+みんなのGOLF 5 (Hot Shots Golf: Out of Bounds, Everybody's Golf: World Tour) and みんなのGOLF 6
+(Hot Shots Golf: World Invitational, Everybody's Golf) to make them playable online once again on emulators and real hardware.
 
 ## Supported versions
+
+### みんなのGOLF 5 / Everybody's Golf: World Tour / Hot Shots Golf: Out of Bounds
+
+| Platform      | Hardware           | Region | Title ID  | Version                      | Status     |
+|---------------|--------------------|--------|-----------|------------------------------|------------|
+| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | PlayStation Move Taiou (DS3) | ✅ Working |
+| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00335 | 1.00 (PSN)                   | Testing    |
+| PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80765 | 1.00 (PSN)                   | Testing    |
+| PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | PlayStation Move Taiou (DS3) | ✅ Working |
+| PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00335 | 1.00 (PSN)                   | ✅ Working |
+| PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80765 | 1.00 (PSN)                   | ✅ Working |
 
 ### みんなのGOLF 6 / Everybody's Golf / Hot Shots Golf: World Invitational
 
@@ -24,24 +35,8 @@
 | PS Vita       | Emulator (Vita3K)  | EU     | PCSF00006 | 1.09        | Untested   |
 | PS Vita       | Emulator (Vita3K)  | JP     | PCSC00001 | 1.36        | Untested   |
 
-### みんなのGOLF 5 / Everybody's Golf: World Tour / Hot Shots Golf: Out of Bounds
-
-| Platform      | Hardware           | Region | Title ID  | Version                          | Status        |
-|---------------|--------------------|--------|-----------|----------------------------------|---------------|
-| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | PlayStation Move Taiou (pad)     | ✅ Working    |
-| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30011 | 1.01 (2007 disc)                 | Untested      |
-| PlayStation 3 | Physical (CFW/HEN) | EU     | BCES00068 | 1.00 (disc)                      | Not yet       |
-| PlayStation 3 | Physical (CFW/HEN) | US     | BCUS98115 | 1.00 (disc)                      | Not yet       |
-| PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00335 | 1.00 (PSN)                       | Not yet       |
-| PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80765 | 1.00 (PSN)                       | Not yet       |
-| PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | PlayStation Move Taiou (pad)     | ✅ Working    |
-| PlayStation 3 | Emulator (RPCS3)   | JP     | BCJS30011 | 1.01 (2007 disc)                 | ⚠️ Partial (no tournaments) |
-| PlayStation 3 | Emulator (RPCS3)   | EU     | BCES00068 | 1.00 (disc)                      | ✅ Working    |
-| PlayStation 3 | Emulator (RPCS3)   | US     | BCUS98115 | 1.00 (disc)                      | ✅ Working    |
-| PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00335 | 1.00 (PSN)                       | ✅ Working    |
-| PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80765 | 1.00 (PSN)                       | ✅ Working    |
-
-PlayStation Move versions (`Move.self`, `*_Move.self`) are not supported yet: choose the normal version when the game asks.
+Choose the normal version, not the PlayStation Move one, when the game asks (PlayStation Move versions are not
+supported yet). The original discs (JP 2007, EU BCES00068, US BCUS98115) are not supported.
 
 ## Installation
 
