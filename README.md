@@ -22,7 +22,7 @@
 |---------------|--------------------|--------|-----------|-------------|------------|
 | PlayStation 3 | Physical (CFW/HEN) | US     | NPUA80864 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Physical (CFW/HEN) | EU     | NPEA00424 | 1.03 (PSN)  | ✅ Working |
-| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30089 | 1.27 (disc) | Untested   |
+| PlayStation 3 | Physical (CFW/HEN) | JP     | BCJS30089 | 1.27 (disc) | ✅ Working |
 | PlayStation 3 | Physical (CFW/HEN) | JP     | NPJA00086 | 1.27 (PSN)  | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | US     | NPUA80864 | 1.03 (PSN)  | ✅ Working |
 | PlayStation 3 | Emulator (RPCS3)   | EU     | NPEA00424 | 1.03 (PSN)  | ✅ Working |
